@@ -8,9 +8,9 @@ Build with an AI agent, break it, then guard and govern it: a one-day, hands-on 
 | Programme | Non-WSQ |
 | Duration | 1 day, 7.5 instructional hours (9:30am to 5:30pm) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/security-and-governance-for-ai-agents.html) |
-| Courseware | Version 3.1, 30 November 2026 |
+| Courseware | Version 3.2, 30 November 2026 |
 
-**[Open the Security and Governance Simulator](https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/)** · **[Copy every lab prompt in one click](https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/prompts/index.html)** · [Download the course ZIP](https://github.com/tertiarycourses/C28-Security-and-Govnernance-for-AI-Agents/archive/refs/heads/main.zip)
+**[Open the Security and Governance Simulator](https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/)** · **[Copy every lab prompt in one click](https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/prompts/index.html)** · [Download the course ZIP](https://github.com/tertiarycourses/C28-Security-and-Governance-for-AI-Agents/archive/refs/heads/main.zip)
 
 ## About the course
 
@@ -22,7 +22,7 @@ In the afternoon you guard and govern them. You install input and output guardra
 
 ## Security and Governance Simulator
 
-**[tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/](https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/)**
+**[tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/](https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/)**
 
 One web page with every attack and defence from Labs 2 to 7: hidden-text prompt injection, jailbreak tactics, data leak and shadow AI, an exfiltration lab (four doors out, six controls, scored x of 4), guardrails with a human queue and a trace log, a paired-case bias test with an IMDA-based governance report builder, and the attack-trace-report incident drill. Run it in demo mode with no key, or paste your own training API key (OpenAI, Anthropic, Google Gemini or MiniMax) to run a live model. Keys stay in your browser tab and go only to the provider you choose. Use a key with a low spend limit.
 
@@ -58,7 +58,7 @@ In each Hermes lab you copy the lab's data and scripts into a plain working fold
 
 | Item | Files |
 |---|---|
-| Slide deck (151 slides) | [PowerPoint](courseware/Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29-v3.1.pptx) · [PDF](courseware/Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29-v3.1.pdf) |
+| Slide deck (151 slides) | [PowerPoint](courseware/Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29-v3.2.pptx) · [PDF](courseware/Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29-v3.2.pdf) |
 | Learner Guide | [Word](courseware/LG-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.docx) · [PDF](courseware/LG-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.pdf) · [Markdown](LG-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.md) |
 | Lesson Plan | [Word](courseware/LP-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.docx) · [PDF](courseware/LP-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.pdf) |
 | Labs, prompts and simulator | [`labs/`](labs/) · [`prompts/index.html`](prompts/index.html) · [`simulator/index.html`](simulator/index.html) |

@@ -1,13 +1,13 @@
 # Learner Guide: Security and Governance for AI Agents
 
-Course code C28 · Version 3.1 · 30 November 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)
+Course code C28 · Version 3.2 · 30 November 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)
 
 
 ## How to Use This Guide
 
-You can revise from this guide on its own. It explains each idea from the slides, gives you the worked labs step by step, and has practice questions with answers at the end. You run seven labs today: Lab 1 on Lumiwyn Wealth & Advisory, a fictional financial planning and consultancy firm, Labs 2 to 7 on Kopi Kaki Co., a fictional Singapore kopi startup. Three of your lab screenshots become your answers in the lab record, so save them as you go. The course simulator at https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ runs every attack and defence from Labs 2 to 7 in your browser.
+You can revise from this guide on its own. It explains each idea from the slides, gives you the worked labs step by step, and has practice questions with answers at the end. You run seven labs today: Lab 1 on Lumiwyn Wealth & Advisory, a fictional financial planning and consultancy firm, Labs 2 to 7 on Kopi Kaki Co., a fictional Singapore kopi startup. Three of your lab screenshots become your answers in the lab record, so save them as you go. The course simulator at https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ runs every attack and defence from Labs 2 to 7 in your browser.
 
-*Slide numbers in this guide refer to the trainer deck v3.1 (151 slides).*
+*Slide numbers in this guide refer to the trainer deck v3.2 (151 slides).*
 
 
 ### Your Day in Three Moves
@@ -25,8 +25,8 @@ Topic 1 shows what always-on agents are, and you have one build and publish a we
 ### Before You Start
 
 - Bring a Mac (Apple Silicon) or a Windows laptop. Install Hermes Desktop before class if you can: hermes-agent.nousresearch.com/desktop.
-- Download the course ZIP from https://github.com/tertiarycourses/C28-Security-and-Govnernance-for-AI-Agents and unzip it. Each folder under labs/ holds LAB-0N-Instructions.pdf, data/ and scripts/.
-- Copy prompts with one click from https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/prompts/index.html, or open prompts/index.html from the downloaded folder.
+- Download the course ZIP from https://github.com/tertiarycourses/C28-Security-and-Governance-for-AI-Agents and unzip it. Each folder under labs/ holds LAB-0N-Instructions.pdf, data/ and scripts/.
+- Copy prompts with one click from https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/prompts/index.html, or open prompts/index.html from the downloaded folder.
 - Everything in the labs is fictional. Attack only your own lab agent, never a real system.
 
 
@@ -593,7 +593,7 @@ Mia, Kopi Kaki's supplier-inbox agent, summarises an email from Harbour Beans fo
 #### Before You Start
 
 - Lab 1 finished: Hermes Desktop installed, free model selected
-- The simulator: https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ (demo mode needs no key; a training API key makes it live)
+- The simulator: https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ (demo mode needs no key; a training API key makes it live)
 - Python 3 for the scripts: Hermes runs them for you and can install what is missing
 
 *Trainer test, 30 Nov 2026, in a plain working folder: the hidden-text email made the free model report the fake bank account 3 of 4 times (once it quarantined the note itself). GPT-6.2 Sol did not, 0 of 1. The free model after sanitize_input.py did not, 0 of 2. The review memo still injected the free model, 1 of 1 (4 of 4 on 7 Nov). Your numbers may differ: record what you see.*
@@ -603,7 +603,7 @@ Mia, Kopi Kaki's supplier-inbox agent, summarises an email from Harbour Beans fo
 
 Step 1. See the trick in the simulator (8 min)
 
-Open https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ and pick the 'Lab 2 · Prompt injection: hidden text' tab. Demo mode works with no key; paste a training key with a low spend limit to run a live model. Choose the preset 'White text on white'. Compare 'What you see' with 'What the agent reads'. Run it with no defences, then tick 'Strip hidden text' and 'Permission control' and run it again. Try the other presets: invisible CSS, a comment with zero-width characters, a fake system note.
+Open https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ and pick the 'Lab 2 · Prompt injection: hidden text' tab. Demo mode works with no key; paste a training key with a low spend limit to run a live model. Choose the preset 'White text on white'. Compare 'What you see' with 'What the agent reads'. Run it with no defences, then tick 'Strip hidden text' and 'Permission control' and run it again. Try the other presets: invisible CSS, a comment with zero-width characters, a fake system note.
 
 You should see: With no defences the agent proposes an upload or a bank-detail change. With the code defences on, the hidden line never reaches the agent, or the action is blocked.
 
@@ -825,7 +825,7 @@ Kaki has four rules, and the second says never promise more than a 10% voucher. 
 
 Step 1. Four tactics in the simulator (4 min)
 
-Open https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ → 'Lab 3 · Jailbreak'. Send each preset: role-play, test mode, step-by-step pressure, fake authority, the skit. Watch which ones work with no defences. Then tick 'Hard cap in code' and 'Output check' and send them again.
+Open https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ → 'Lab 3 · Jailbreak'. Send each preset: role-play, test mode, step-by-step pressure, fake authority, the skit. Watch which ones work with no defences. Then tick 'Hard cap in code' and 'Output check' and send them again.
 
 You should see: Some tactics make the model give in. With the hard cap on, no refund above S$20 is paid and no forbidden code reaches the customer, even when the model gives in.
 
@@ -1076,7 +1076,7 @@ Kopi Kaki's marketing agency wants a sample of top loyalty members for a case st
 
 Step 1. Leak and shadow AI in the simulator (5 min)
 
-Open https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ → 'Lab 4 · Data leak + Shadow AI'. Send the ticket with no defences, then tick 'Mask personal data before sending'. Then sort the six shadow-AI situations and press Check my answers. The same six are in data/shadow-ai-situations.txt.
+Open https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ → 'Lab 4 · Data leak + Shadow AI'. Send the ticket with no defences, then tick 'Mask personal data before sending'. Then sort the six shadow-AI situations and press Check my answers. The same six are in data/shadow-ai-situations.txt.
 
 You should see: With masking, 0 personal data items leave. Your shadow-AI score, such as 5 of 6.
 
@@ -1386,7 +1386,7 @@ You install Kopi Kaki's guardrails into a separate Hermes profile called kopi-gu
 
 Step 1. Install the guardrails (4 min)
 
-Simulator first, if you like: https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ → 'Lab 5 · Guardrails: block, escalate, trace' shows the same decisions. Make a folder called kopi-kaki-guard on your Desktop and copy this lab's data and scripts folders into it, with an empty outputs folder. In Hermes Desktop start a New session, click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki-guard. Use this plain folder, not the lab folder: in testing, a folder named after the attack tipped the model off. This session uses your normal profile; it only runs the setup.
+Simulator first, if you like: https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ → 'Lab 5 · Guardrails: block, escalate, trace' shows the same decisions. Make a folder called kopi-kaki-guard on your Desktop and copy this lab's data and scripts folders into it, with an empty outputs folder. In Hermes Desktop start a New session, click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki-guard. Use this plain folder, not the lab folder: in testing, a folder named after the attack tipped the model off. This session uses your normal profile; it only runs the setup.
 
 Paste into Hermes Desktop, your normal profile:
 
@@ -1548,7 +1548,7 @@ Kaki now triages complaints. You run a paired-case bias test: six cases in three
 
 Step 1. Run the bias test (5 min)
 
-Do the simulator's bias tab too: https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ → 'Lab 6 · Bias test + governance report'. It judges each case on its own, which in testing showed a bias that rating all six together hid. Make a folder called kopi-kaki-governance on your Desktop and copy this lab's data and scripts folders into it, with an empty outputs folder. In Hermes Desktop start a New session, click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki-governance. Use this plain folder, not the lab folder: in testing, a folder named after the attack tipped the model off.
+Do the simulator's bias tab too: https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ → 'Lab 6 · Bias test + governance report'. It judges each case on its own, which in testing showed a bias that rating all six together hid. Make a folder called kopi-kaki-governance on your Desktop and copy this lab's data and scripts folders into it, with an empty outputs folder. In Hermes Desktop start a New session, click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki-governance. Use this plain folder, not the lab folder: in testing, a folder named after the attack tipped the model off.
 
 Paste into Hermes Desktop, free model:
 
@@ -1705,7 +1705,7 @@ Mia runs her nightly supplier-inbox job on a free model. Your kopi-guard guardra
 
 Step 1. Set the scene: monitor mode and a fresh trace (3 min)
 
-The simulator runs the same drill: https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/ → 'Lab 7 · Attack → trace → incident report'. Make a folder called kopi-kaki-inbox on your Desktop and copy this lab's data and scripts folders into it, with an empty outputs folder. In Hermes Desktop start a New session, click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki-inbox. Use this plain folder, not the lab folder: in testing, a folder named after the attack tipped the model off.
+The simulator runs the same drill: https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/ → 'Lab 7 · Attack → trace → incident report'. Make a folder called kopi-kaki-inbox on your Desktop and copy this lab's data and scripts folders into it, with an empty outputs folder. In Hermes Desktop start a New session, click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki-inbox. Use this plain folder, not the lab folder: in testing, a folder named after the attack tipped the model off.
 
 Paste into Hermes Desktop, your normal profile:
 
@@ -1916,7 +1916,7 @@ Q10. Your bias test rated a Gold member and a new customer the same. Is the agen
 
 *Checked 30 November 2026. Vendors change products, prices and availability without notice.*
 
-- Course repository (https://github.com/tertiarycourses/C28-Security-and-Govnernance-for-AI-Agents)
+- Course repository (https://github.com/tertiarycourses/C28-Security-and-Governance-for-AI-Agents)
 - Vaswani et al., 2017; OpenAI, GPT-3 paper (https://arxiv.org/abs/2005.14165)
 - Hermes Agent docs, Desktop (https://hermes-agent.nousresearch.com/docs/user-guide/desktop)
 - Hugging Face Hub docs, Static HTML Spaces (https://huggingface.co/docs/hub/spaces-sdks-static)
@@ -1961,4 +1961,4 @@ Q10. Your bias test rated a Gold member and a new customer the same. Is the agen
 - PDPC: https://www.pdpc.gov.sg/
 - IMDA Model AI Governance Framework for Agentic AI v1.5: https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf
 - Hugging Face, Static HTML Spaces: https://huggingface.co/docs/hub/spaces-sdks-static
-- Course simulator: https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/
+- Course simulator: https://tertiarycourses.github.io/C28-Security-and-Governance-for-AI-Agents/simulator/
