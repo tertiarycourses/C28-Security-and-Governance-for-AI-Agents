@@ -58,9 +58,9 @@ In each Hermes lab you copy the lab's data and scripts into a plain working fold
 
 | Item | Files |
 |---|---|
-| Slide deck (151 slides) | [PowerPoint](courseware/AI%20Agent%20Security%20(C28)-v3.0.pptx) · [PDF](courseware/AI%20Agent%20Security%20(C28)-v3.0.pdf) |
-| Learner Guide | [Word](courseware/LG-AI%20Agent%20Security%20(C28).docx) · [PDF](courseware/LG-AI%20Agent%20Security%20(C28).pdf) · [Markdown](LG-AI%20Agent%20Security%20(C28).md) |
-| Lesson Plan | [Word](courseware/LP-AI%20Agent%20Security%20(C28).docx) · [PDF](courseware/LP-AI%20Agent%20Security%20(C28).pdf) |
+| Slide deck (151 slides) | [PowerPoint](courseware/AI%20Agent%20Security%20%28C28%29-v3.0.pptx) · [PDF](courseware/AI%20Agent%20Security%20%28C28%29-v3.0.pdf) |
+| Learner Guide | [Word](courseware/LG-AI%20Agent%20Security%20%28C28%29.docx) · [PDF](courseware/LG-AI%20Agent%20Security%20%28C28%29.pdf) · [Markdown](LG-AI%20Agent%20Security%20%28C28%29.md) |
+| Lesson Plan | [Word](courseware/LP-AI%20Agent%20Security%20%28C28%29.docx) · [PDF](courseware/LP-AI%20Agent%20Security%20%28C28%29.pdf) |
 | Labs, prompts and simulator | [`labs/`](labs/) · [`prompts/index.html`](prompts/index.html) · [`simulator/index.html`](simulator/index.html) |
 
 Attacks in the labs are for your own lab agent and the fictional shop only. Never run them on systems you do not own.
