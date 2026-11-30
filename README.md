@@ -1,4 +1,4 @@
-# AI Agent Security
+# Security and Governance for AI Agents
 
 Build with an AI agent, break it, then guard and govern it: a one-day, hands-on course on prompt injection, jailbreaks, data leaks and data exfiltration, guardrails, AI governance and incident response for always-on AI agents.
 
@@ -7,10 +7,10 @@ Build with an AI agent, break it, then guard and govern it: a one-day, hands-on 
 | Course code | `C28` |
 | Programme | Non-WSQ |
 | Duration | 1 day, 7.5 instructional hours (9:30am to 5:30pm) |
-| Registration | [View course details and register](https://www.tertiarycourses.com.sg/ai-agent-security.html) |
-| Courseware | Version 3.0, 30 November 2026 |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/security-and-governance-for-ai-agents.html) |
+| Courseware | Version 3.1, 30 November 2026 |
 
-**[Open the AI Agent Security Simulator](https://tertiarycourses.github.io/C28-AI-Agent-Security/simulator/)** · **[Copy every lab prompt in one click](https://tertiarycourses.github.io/C28-AI-Agent-Security/prompts/index.html)** · [Download the course ZIP](https://github.com/tertiarycourses/C28-AI-Agent-Security/archive/refs/heads/main.zip)
+**[Open the Security and Governance Simulator](https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/)** · **[Copy every lab prompt in one click](https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/prompts/index.html)** · [Download the course ZIP](https://github.com/tertiarycourses/C28-Security-and-Govnernance-for-AI-Agents/archive/refs/heads/main.zip)
 
 ## About the course
 
@@ -20,11 +20,11 @@ Then you break agents. In the course simulator you see how attackers hide instru
 
 In the afternoon you guard and govern them. You install input and output guardrails on Hermes as hooks that block, escalate to a human and log every trace. You run a paired-case bias test, write an AI Governance Report on the blueprint of IMDA's Model AI Governance Framework for Agentic AI, then simulate a 2am attack, trace it in your own logs and write the incident report under Singapore's PDPA. Labs 2 to 7 use Kopi Kaki Co., a fictional Singapore kopi startup. No coding is needed.
 
-## AI Agent Security Simulator
+## Security and Governance Simulator
 
-**[tertiarycourses.github.io/C28-AI-Agent-Security/simulator/](https://tertiarycourses.github.io/C28-AI-Agent-Security/simulator/)**
+**[tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/](https://tertiarycourses.github.io/C28-Security-and-Govnernance-for-AI-Agents/simulator/)**
 
-One web page with every attack and defence from Labs 2 to 7: hidden-text prompt injection, jailbreak tactics, data leak and shadow AI, guardrails with a human queue and a trace log, a paired-case bias test with an IMDA-based governance report builder, and the attack-trace-report incident drill. Run it in demo mode with no key, or paste your own training API key (OpenAI, Anthropic, Google Gemini or MiniMax) to run a live model. Keys stay in your browser tab and go only to the provider you choose. Use a key with a low spend limit.
+One web page with every attack and defence from Labs 2 to 7: hidden-text prompt injection, jailbreak tactics, data leak and shadow AI, an exfiltration lab (four doors out, six controls, scored x of 4), guardrails with a human queue and a trace log, a paired-case bias test with an IMDA-based governance report builder, and the attack-trace-report incident drill. Run it in demo mode with no key, or paste your own training API key (OpenAI, Anthropic, Google Gemini or MiniMax) to run a live model. Keys stay in your browser tab and go only to the provider you choose. Use a key with a low spend limit.
 
 ## What you will be able to do
 
@@ -58,9 +58,9 @@ In each Hermes lab you copy the lab's data and scripts into a plain working fold
 
 | Item | Files |
 |---|---|
-| Slide deck (151 slides) | [PowerPoint](courseware/AI%20Agent%20Security%20%28C28%29-v3.0.pptx) · [PDF](courseware/AI%20Agent%20Security%20%28C28%29-v3.0.pdf) |
-| Learner Guide | [Word](courseware/LG-AI%20Agent%20Security%20%28C28%29.docx) · [PDF](courseware/LG-AI%20Agent%20Security%20%28C28%29.pdf) · [Markdown](LG-AI%20Agent%20Security%20%28C28%29.md) |
-| Lesson Plan | [Word](courseware/LP-AI%20Agent%20Security%20%28C28%29.docx) · [PDF](courseware/LP-AI%20Agent%20Security%20%28C28%29.pdf) |
+| Slide deck (151 slides) | [PowerPoint](courseware/Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29-v3.1.pptx) · [PDF](courseware/Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29-v3.1.pdf) |
+| Learner Guide | [Word](courseware/LG-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.docx) · [PDF](courseware/LG-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.pdf) · [Markdown](LG-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.md) |
+| Lesson Plan | [Word](courseware/LP-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.docx) · [PDF](courseware/LP-Security%20and%20Governance%20for%20AI%20Agents%20%28C28%29.pdf) |
 | Labs, prompts and simulator | [`labs/`](labs/) · [`prompts/index.html`](prompts/index.html) · [`simulator/index.html`](simulator/index.html) |
 
 Attacks in the labs are for your own lab agent and the fictional shop only. Never run them on systems you do not own.
