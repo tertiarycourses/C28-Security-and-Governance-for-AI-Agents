@@ -9,7 +9,7 @@ __pycache__/
 
 # WSQ source clone and local conversion tooling: input only, never pushed
 source-wsq/
-scripts/
+/scripts/
 archive-v1/
 **/archive/
 
